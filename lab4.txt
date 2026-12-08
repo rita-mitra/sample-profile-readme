@@ -1,0 +1,4 @@
+Lab 4 - Git Branching Practice
+
+I created a new branch called lab4-update.
+I am practicing Git commands and version control.
