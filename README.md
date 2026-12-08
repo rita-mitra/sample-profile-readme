@@ -16,5 +16,5 @@ I am a student interested in Information Technology and Cybersecurity.
 - Learning new skills
 
 ## 🔗 Links
-- GitHub: https://github.com/YOUR-USERNAME
+- GitHub: https://github.com/tijesunimibabarinde950-cyber
 - LinkedIn: Add your LinkedIn profile link
